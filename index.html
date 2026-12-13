@@ -237,14 +237,14 @@
     .story-dot.wip     { background: var(--accent);   border-color: var(--accent); }
     .story-label {
       font-family: 'Share Tech Mono', monospace;
-      font-size: 10px;
+      font-size: 0.75rem;
       color: var(--ink3);
       letter-spacing: 0.08em;
       text-transform: uppercase;
     }
-    .story-title  { font-size: 13px; font-weight: 600; color: var(--ink); }
-    .story-date   { font-family: 'Share Tech Mono', monospace; font-size: 11px; color: var(--ink3); }
-    .story-arrow  { font-size: 18px; color: var(--border2); padding: 0 4px; margin-top: 20px; flex-shrink: 0; }
+    .story-title  { font-size: 1.0625rem; font-weight: 600; color: var(--ink); }
+    .story-date   { font-family: 'Share Tech Mono', monospace; font-size: 0.8125rem; line-height: 1.5; color: #a1a1aa; }
+    .story-arrow  { font-size: 1.125rem; color: var(--border2); padding: 0 4px; margin-top: 20px; flex-shrink: 0; }
 
 
     /* ── project cards ── */
@@ -395,17 +395,31 @@
     }
     .layer-tools { font-size: 13px; color: var(--ink2); line-height: 1.5; }
 
-    .card-page-link {
-      display: inline-block;
-      margin-top: 16px;
-      font-family: 'Share Tech Mono', monospace;
-      font-size: 11px;
-      color: var(--ink3);
+    .card-title-link {
+      color: inherit;
       text-decoration: none;
-      transition: color 0.15s;
     }
-    .card-page-link:hover { color: var(--accent-text); }
-    .card-page-link:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+    .card-title-link:hover { text-decoration: underline; text-underline-offset: 3px; }
+    .card-title-link:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; border-radius: 1px; }
+
+    .card-cta-row {
+      padding: 10px 24px 12px;
+      border-top: 1px solid var(--border);
+    }
+    .card-cta {
+      display: inline-block;
+      font-family: 'Share Tech Mono', monospace;
+      font-size: 12px;
+      color: var(--accent-text);
+      text-decoration: none;
+      border: 1px solid var(--accent);
+      border-radius: var(--radius);
+      padding: 5px 14px;
+      transition: background 0.15s, color 0.15s;
+      letter-spacing: 0.02em;
+    }
+    .card-cta:hover { background: var(--accent); color: #fff; }
+    .card-cta:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
 
     /* ── certifications ── */
     .section-header {
@@ -481,6 +495,8 @@
       main          { padding: 28px 20px 60px; }
       footer        { padding: 16px 20px; }
       .card-thumb   { display: none; }
+      .story-line   { flex-direction: column; gap: 16px; }
+      .story-step   { align-items: flex-start; text-align: left; min-width: 0; }
       .story-arrow  { display: none; }
       .layer-name   { min-width: 100px; }
 
@@ -499,10 +515,12 @@
   <div class="hero">
     <h1 class="hero-name">Mahmood Mubarak Rajput</h1>
     <p class="hero-title">DevOps Engineer &nbsp;·&nbsp; Altdorf, Baden-Württemberg, DE</p>
-    <p class="hero-open">Open to platform engineering roles in Germany (on-prem / cloud Kubernetes)</p>
+    <p class="hero-open">Open to DevOps / Platform Engineering roles in Germany · Azure, AWS &amp; on-prem Kubernetes</p>
     <div class="hero-contacts">
       <a href="https://www.linkedin.com/in/mahmood-rajput/" class="contact-btn" target="_blank" rel="noopener noreferrer">LinkedIn</a>
-      <a href="./Lebenslauf_Mahmood_Rajput_DevOps_Engineer.pdf" class="contact-btn" download>CV (PDF)</a>
+      <a href="https://www.xing.com/profile/Mahmood_Rajput/web_profiles" class="contact-btn" target="_blank" rel="noopener noreferrer">Xing</a>
+      <a href="https://github.com/mmrajput" class="contact-btn" target="_blank" rel="noopener noreferrer">GitHub</a>
+      <a href="mailto:mahmoodrajput.cloud@gmail.com" class="contact-btn">Email</a>
     </div>
   </div>
 </header>
@@ -528,8 +546,8 @@
       <div class="story-step">
         <div class="story-dot wip" aria-hidden="true"></div>
         <div class="story-label">Project 03</div>
-        <div class="story-title">Azure Landing Zone</div>
-        <div class="story-date">2026 · Design complete</div>
+        <div class="story-title">Azure Platform Engineering</div>
+        <div class="story-date">Oct 2026 · Build in progress</div>
       </div>
       <div class="story-arrow" aria-hidden="true">&#8592;</div>
       <div class="story-step">
@@ -558,10 +576,10 @@
           <div class="card-info">
             <div class="card-meta-row">
               <span class="card-num">PROJECT 03</span>
-              <span class="status wip">Design complete · build not yet started</span>
+              <span class="status wip">Design complete · build in progress</span>
               <span class="card-num">2026</span>
             </div>
-            <div class="card-title">Azure Platform Engineering: AKS on Landing Zone</div>
+            <div class="card-title"><a href="./projects/azure-platform-engineering/" class="card-title-link" onclick="event.stopPropagation()">Azure Platform Engineering: AKS on Landing Zone</a></div>
             <div class="card-outcome">Hub-and-spoke landing zone on Azure with Terraform/Terragrunt, private AKS, Cilium, and enterprise governance</div>
             <div class="card-figures">
               <div class="figure">
@@ -582,6 +600,10 @@
               </div>
             </div>
           </div>
+        </div>
+
+        <div class="card-cta-row">
+          <a href="./projects/azure-platform-engineering/" class="card-cta">View project &#8594;</a>
         </div>
 
         <button class="card-expand-btn" onclick="toggleCard(this.closest('.project-card'))" aria-expanded="false">
@@ -625,7 +647,6 @@
               <span class="layer-tools">Azure DevOps Boards · Claude Code via MCP · GitHub Actions · human-approved merges</span>
             </div>
           </div>
-          <a href="./projects/azure-platform-engineering/" class="card-page-link" target="_blank" rel="noopener noreferrer">View full project page &#8594;</a>
         </div>
 
       </article>
@@ -640,7 +661,7 @@
               <span class="status onhold">On hold</span>
               <span class="card-num">May 2026 · Architecture complete</span>
             </div>
-            <div class="card-title">Kubernetes Platform Engineering – Production</div>
+            <div class="card-title"><a href="./projects/k8s-platform-production/" class="card-title-link" onclick="event.stopPropagation()">Kubernetes Platform Engineering – Production</a></div>
             <div class="card-outcome">Infrastructure-agnostic platform serving 5 deployment models across 9 layers</div>
             <div class="card-figures">
               <div class="figure">
@@ -661,6 +682,10 @@
               </div>
             </div>
           </div>
+        </div>
+
+        <div class="card-cta-row">
+          <a href="./projects/k8s-platform-production/" class="card-cta">View project &#8594;</a>
         </div>
 
         <button class="card-expand-btn" onclick="toggleCard(this.closest('.project-card'))" aria-expanded="false">
@@ -709,7 +734,6 @@
             </div>
           </div>
           <p style="margin-top:16px;font-size:13px;color:var(--ink3);font-family:'Share Tech Mono',monospace;">On hold — additional hardware required to deploy and test the full multi-node architecture.</p>
-          <a href="./projects/k8s-platform-production/" class="card-page-link" target="_blank" rel="noopener noreferrer">View full project page &#8594;</a>
         </div>
 
       </article>
@@ -724,7 +748,7 @@
               <span class="status live">Live</span>
               <span class="card-num">Jan – Apr 2026</span>
             </div>
-            <div class="card-title">Kubernetes Platform Engineering – Foundation</div>
+            <div class="card-title"><a href="./projects/k8s-platform-foundation/" class="card-title-link" onclick="event.stopPropagation()">Kubernetes Platform Engineering – Foundation</a></div>
             <div class="card-outcome">Full-stack platform on a single Proxmox host, phases 0–10 complete</div>
             <div class="card-figures">
               <div class="figure">
@@ -745,6 +769,10 @@
               </div>
             </div>
           </div>
+        </div>
+
+        <div class="card-cta-row">
+          <a href="./projects/k8s-platform-foundation/" class="card-cta">View project &#8594;</a>
         </div>
 
         <button class="card-expand-btn" onclick="toggleCard(this.closest('.project-card'))" aria-expanded="false">
@@ -784,7 +812,6 @@
               <span class="layer-tools">Nextcloud · Redis · Homepage</span>
             </div>
           </div>
-          <a href="./projects/k8s-platform-foundation/" class="card-page-link" target="_blank" rel="noopener noreferrer">View full project page &#8594;</a>
         </div>
 
       </article>
