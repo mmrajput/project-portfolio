@@ -237,14 +237,14 @@
     .story-dot.wip     { background: var(--accent);   border-color: var(--accent); }
     .story-label {
       font-family: 'Share Tech Mono', monospace;
-      font-size: 10px;
+      font-size: 0.75rem;
       color: var(--ink3);
       letter-spacing: 0.08em;
       text-transform: uppercase;
     }
-    .story-title  { font-size: 13px; font-weight: 600; color: var(--ink); }
-    .story-date   { font-family: 'Share Tech Mono', monospace; font-size: 11px; color: var(--ink3); }
-    .story-arrow  { font-size: 18px; color: var(--border2); padding: 0 4px; margin-top: 20px; flex-shrink: 0; }
+    .story-title  { font-size: 1.0625rem; font-weight: 600; color: var(--ink); }
+    .story-date   { font-family: 'Share Tech Mono', monospace; font-size: 0.8125rem; line-height: 1.5; color: #a1a1aa; }
+    .story-arrow  { font-size: 1.125rem; color: var(--border2); padding: 0 4px; margin-top: 20px; flex-shrink: 0; }
 
 
     /* ── project cards ── */
@@ -495,6 +495,8 @@
       main          { padding: 28px 20px 60px; }
       footer        { padding: 16px 20px; }
       .card-thumb   { display: none; }
+      .story-line   { flex-direction: column; gap: 16px; }
+      .story-step   { align-items: flex-start; text-align: left; min-width: 0; }
       .story-arrow  { display: none; }
       .layer-name   { min-width: 100px; }
 
