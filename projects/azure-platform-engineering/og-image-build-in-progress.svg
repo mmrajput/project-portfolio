@@ -22,7 +22,7 @@
   <text x="72" y="192"
         font-family="DejaVu Sans,Liberation Sans,sans-serif"
         font-size="58" font-weight="700"
-        fill="#ffffff">AKS on a Landing Zone</text>
+        fill="#ffffff">AKS reference platform</text>
 
   <!-- Subtitle -->
   <text x="72" y="238"
@@ -36,7 +36,7 @@
   <!-- Status text -->
   <text x="88" y="288"
         font-family="DejaVu Sans,Liberation Sans,sans-serif"
-        font-size="20" fill="#888888">Design complete · build not yet started</text>
+        font-size="20" fill="#888888">Design complete · build in progress</text>
 
   <!-- Tag pill -->
   <rect x="88" y="308" width="136" height="26" rx="2"
