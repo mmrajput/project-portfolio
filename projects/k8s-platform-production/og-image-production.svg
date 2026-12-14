@@ -1,0 +1,140 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+  <defs>
+    <pattern id="dots" x="0" y="0" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="1" cy="1" r="1" fill="rgba(255,255,255,0.07)"/>
+    </pattern>
+  </defs>
+
+  <!-- Background -->
+  <rect width="1200" height="630" fill="#0d0d0d"/>
+  <rect width="1200" height="630" fill="url(#dots)"/>
+
+  <!-- Left accent bar -->
+  <rect x="0" y="0" width="6" height="630" fill="#ff5a1f"/>
+
+  <!-- Label -->
+  <text x="72" y="118"
+        font-family="DejaVu Sans,Liberation Sans,sans-serif"
+        font-size="22" font-weight="600" letter-spacing="2"
+        fill="#ff5a1f">KUBERNETES PLATFORM PRODUCTION</text>
+
+  <!-- Main heading -->
+  <text x="72" y="192"
+        font-family="DejaVu Sans,Liberation Sans,sans-serif"
+        font-size="52" font-weight="700"
+        fill="#ffffff">Talos Linux · CAPI · ArgoCD GitOps</text>
+
+  <!-- Subtitle -->
+  <text x="72" y="238"
+        font-family="DejaVu Sans,Liberation Sans,sans-serif"
+        font-size="22" font-weight="400"
+        fill="#888888">Nine layers · five deployment models · infrastructure-agnostic</text>
+
+  <!-- Status indicator dot -->
+  <circle cx="72" cy="282" r="5" fill="#888888"/>
+
+  <!-- Status text -->
+  <text x="88" y="288"
+        font-family="DejaVu Sans,Liberation Sans,sans-serif"
+        font-size="20" fill="#888888">Architecture complete · on hold</text>
+
+  <!-- Divider -->
+  <line x1="72" y1="354" x2="1128" y2="354" stroke="#2a2a2a" stroke-width="1"/>
+
+  <!-- Section label -->
+  <text x="72" y="380"
+        font-family="DejaVu Sans,Liberation Sans,sans-serif"
+        font-size="13" font-weight="600" letter-spacing="1.5"
+        fill="#444444">PLATFORM LAYERS</text>
+
+  <!-- Layer boxes — 5 boxes: 196px wide, 16px gap, left=72 -->
+  <!-- Box 1: Infrastructure -->
+  <rect x="72" y="396" width="196" height="104" rx="2"
+        fill="#1a1a1a" stroke="#2a2a2a" stroke-width="1"/>
+  <rect x="72" y="396" width="4" height="104" fill="#7eb8f7" rx="1"/>
+  <text x="88" y="424"
+        font-family="DejaVu Sans,Liberation Sans,sans-serif"
+        font-size="17" font-weight="700" fill="#ffffff">Infrastructure</text>
+  <text x="88" y="445"
+        font-family="DejaVu Sans,Liberation Sans,sans-serif"
+        font-size="13" fill="#888888">Talos Linux + CAPI</text>
+  <text x="88" y="462"
+        font-family="DejaVu Sans,Liberation Sans,sans-serif"
+        font-size="13" fill="#888888">Proxmox VE</text>
+  <text x="88" y="479"
+        font-family="DejaVu Sans,Liberation Sans,sans-serif"
+        font-size="13" fill="#888888">kube-vip · MetalLB</text>
+
+  <!-- Box 2: GitOps -->
+  <rect x="284" y="396" width="196" height="104" rx="2"
+        fill="#1a1a1a" stroke="#2a2a2a" stroke-width="1"/>
+  <rect x="284" y="396" width="4" height="104" fill="#7de8a0" rx="1"/>
+  <text x="300" y="424"
+        font-family="DejaVu Sans,Liberation Sans,sans-serif"
+        font-size="17" font-weight="700" fill="#ffffff">GitOps</text>
+  <text x="300" y="445"
+        font-family="DejaVu Sans,Liberation Sans,sans-serif"
+        font-size="13" fill="#888888">ArgoCD · GitLab CE</text>
+  <text x="300" y="462"
+        font-family="DejaVu Sans,Liberation Sans,sans-serif"
+        font-size="13" fill="#888888">Rook-Ceph · MinIO</text>
+  <text x="300" y="479"
+        font-family="DejaVu Sans,Liberation Sans,sans-serif"
+        font-size="13" fill="#888888">Velero · CNPG</text>
+
+  <!-- Box 3: Security -->
+  <rect x="496" y="396" width="196" height="104" rx="2"
+        fill="#1a1a1a" stroke="#2a2a2a" stroke-width="1"/>
+  <rect x="496" y="396" width="4" height="104" fill="#ff7096" rx="1"/>
+  <text x="512" y="424"
+        font-family="DejaVu Sans,Liberation Sans,sans-serif"
+        font-size="17" font-weight="700" fill="#ffffff">Security</text>
+  <text x="512" y="445"
+        font-family="DejaVu Sans,Liberation Sans,sans-serif"
+        font-size="13" fill="#888888">Kyverno · Falco</text>
+  <text x="512" y="462"
+        font-family="DejaVu Sans,Liberation Sans,sans-serif"
+        font-size="13" fill="#888888">Cilium · Harbor</text>
+  <text x="512" y="479"
+        font-family="DejaVu Sans,Liberation Sans,sans-serif"
+        font-size="13" fill="#888888">Kubescape · Headscale</text>
+
+  <!-- Box 4: Observability -->
+  <rect x="708" y="396" width="196" height="104" rx="2"
+        fill="#1a1a1a" stroke="#2a2a2a" stroke-width="1"/>
+  <rect x="708" y="396" width="4" height="104" fill="#ffd080" rx="1"/>
+  <text x="724" y="424"
+        font-family="DejaVu Sans,Liberation Sans,sans-serif"
+        font-size="17" font-weight="700" fill="#ffffff">Observability</text>
+  <text x="724" y="445"
+        font-family="DejaVu Sans,Liberation Sans,sans-serif"
+        font-size="13" fill="#888888">OTel · Prometheus</text>
+  <text x="724" y="462"
+        font-family="DejaVu Sans,Liberation Sans,sans-serif"
+        font-size="13" fill="#888888">Loki · Grafana</text>
+  <text x="724" y="479"
+        font-family="DejaVu Sans,Liberation Sans,sans-serif"
+        font-size="13" fill="#888888">Hubble · Alertmanager</text>
+
+  <!-- Box 5: Identity -->
+  <rect x="920" y="396" width="208" height="104" rx="2"
+        fill="#1a1a1a" stroke="#2a2a2a" stroke-width="1"/>
+  <rect x="920" y="396" width="4" height="104" fill="#c59dff" rx="1"/>
+  <text x="936" y="424"
+        font-family="DejaVu Sans,Liberation Sans,sans-serif"
+        font-size="17" font-weight="700" fill="#ffffff">Identity</text>
+  <text x="936" y="445"
+        font-family="DejaVu Sans,Liberation Sans,sans-serif"
+        font-size="13" fill="#888888">Vault · ESO</text>
+  <text x="936" y="462"
+        font-family="DejaVu Sans,Liberation Sans,sans-serif"
+        font-size="13" fill="#888888">Keycloak · cert-manager</text>
+  <text x="936" y="479"
+        font-family="DejaVu Sans,Liberation Sans,sans-serif"
+        font-size="13" fill="#888888">GitLab Runner · Renovate</text>
+
+  <!-- Footer attribution -->
+  <text x="1128" y="606"
+        font-family="DejaVu Sans Mono,Liberation Mono,monospace"
+        font-size="13" fill="#444444" text-anchor="end">mmrajput.github.io/project-portfolio</text>
+</svg>
