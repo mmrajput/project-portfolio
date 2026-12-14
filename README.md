@@ -32,15 +32,13 @@ Sidero Talos Linux Reference Architecture 2025.
 
 ---
 
-### Azure Platform Engineering – AKS on Landing Zone
-`Project 03 · Nov 2026 · Status: In progress`
+### Azure Platform Engineering
+`Project 03 · Oct 2026 · Status: Design complete, build in progress (Phase 1a)`
 
-An enterprise Azure platform in one repo: hub-and-spoke landing zone, private
-AKS with Cilium, Terraform/Terragrunt, ArgoCD GitOps, policy-as-code and
-signed supply chain. 41 components documented across two editions. Base
-Edition: rebuilt on demand at about €13 per 10-hour session. Enterprise
-Edition: €5,260–7,500/mo at NFR-04 load. Design complete; build not yet
-started.
+An application-agnostic Azure platform for regulated enterprises, built with
+production practices at sandbox scale using Terraform, Terragrunt, ArgoCD and
+GitHub Actions. Base Edition: €1.27/hr on demand, ~€13 per session. Enterprise
+Edition: €5,260–7,500/mo at NFR-04 load. Design complete; build in progress (Phase 1a).
 
 → [Project page](https://mmrajput.github.io/project-portfolio/projects/azure-platform-engineering/)
 · [GitHub repo](https://github.com/mmrajput/azure-platform-engineering)
